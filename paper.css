@@ -1,23 +1,24 @@
-:root{color-scheme:light;--ink:#183740;--line:#d6cdb9;--red:#ac4226;--blue:#0d586b}
+:root{color-scheme:light dark;--ink:#19273e;--line:#dae2ef;--blue:#245fd9;--base:#f4f7fc;--muted:#5c6e87}
 *{box-sizing:border-box}
-body{margin:0 auto;max-width:820px;padding:clamp(20px,5vw,48px);background:#faf7ef;color:var(--ink);font:17px/1.75 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;overflow-wrap:anywhere}
+body{margin:0 auto;max-width:820px;padding:clamp(20px,5vw,48px);background:var(--base);color:var(--ink);font:17px/1.75 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;overflow-wrap:anywhere}
 header,nav{display:flex;align-items:center;gap:10px 22px;flex-wrap:wrap}
 header{padding:4px 0 22px;border-bottom:1px solid var(--line)}
 header img{border-radius:13px}
-strong,h1,h2{font-family:Baskerville,Georgia,"Songti SC","Yu Mincho",serif;text-wrap:balance}
+strong,h1,h2{text-wrap:balance}
 strong{font-size:30px;margin-right:auto}
 nav{font-size:16px}
 .languages{padding:15px 0;gap:5px 18px;font-size:14px}
 nav a{padding:4px 0;text-decoration:none}
 a{color:var(--blue);text-underline-offset:5px}
-a[aria-current]{color:var(--red);text-decoration:underline;text-decoration-thickness:2px}
+a[aria-current]{color:var(--blue);text-decoration:underline;text-decoration-thickness:2px}
 a:hover{text-decoration:underline}
-a:focus-visible{outline:2px solid var(--red);outline-offset:4px}
+a:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
 main{margin:36px auto 42px}
 h1{font-size:clamp(32px,5vw,46px);line-height:1.18;letter-spacing:-.02em;margin:0 0 10px}
-time,.refs{font-size:15px;color:#526368}
+time,.refs{font-size:15px;color:var(--muted)}
 h2{font-size:23px;line-height:1.38;margin:34px 0 6px}
 p{margin:0 0 16px}
 pre{white-space:pre-wrap;font:15px/1.7 ui-monospace,monospace;overflow-wrap:anywhere}
 footer{border-top:1px solid var(--line);padding:22px 0 36px;font-size:16px}
 @media(max-width:600px){header nav{flex-basis:100%}nav{gap:6px 16px}.languages{gap:3px 15px}body{font-size:16px}main{margin-top:23px}}
+@media(prefers-color-scheme:dark){:root{--ink:#e6edf9;--line:#334156;--blue:#8cb8ff;--base:#151c29;--muted:#a6b6ce}}
